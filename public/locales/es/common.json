@@ -1,0 +1,8 @@
+{
+  "nav": { "home": "Inicio", "courses": "Cursos", "instructors": "Intructores", "pricing": "Precios", "contact": "Contacto" },
+  "hero": { "title": "Code+ Academia", "subtitle": "Cursos prácticos y basados en proyectos para aprendices de Norteamérica." },
+  "courses": { "title": "Cursos", "lead": "Desarrolla habilidades demandadas con currículos basados en proyectos.", "intro": "Introducción a Python", "intro_desc": "Aprende fundamentos de Python y crea proyectos simples.", "js": "JavaScript Esencial", "js_desc": "Domina el núcleo del desarrollo web con conceptos modernos de JS.", "fullstack": "Desarrollo Web Full-Stack", "fullstack_desc": "Del frontend al backend, construye una aplicación web completa." },
+  "instructors": { "title": "Instructores" },
+  "pricing": { "title": "Precios", "lead": "Planes simples y transparentes para individuos y equipos.", "starter": "Starter", "pro": "Pro", "team": "Equipo" },
+  "contact": { "title": "Contacto", "lead": "¿Preguntas? Contáctanos y responderemos pronto.", "name": "Tu nombre", "email": "Correo", "message": "Mensaje", "send": "Enviar mensaje" }
+}

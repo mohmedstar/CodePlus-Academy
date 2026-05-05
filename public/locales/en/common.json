@@ -1,0 +1,8 @@
+{
+  "nav": { "home": "Home", "courses": "Courses", "instructors": "Instructors", "pricing": "Pricing", "contact": "Contact" },
+  "hero": { "title": "Code+ Academy", "subtitle": "Practical, project-based programming courses for North American learners." },
+  "courses": { "title": "Courses", "lead": "Build in-demand skills with project-based curricula.", "intro": "Intro to Python", "intro_desc": "Learn Python fundamentals and build simple data-driven projects.", "js": "JavaScript Essentials", "js_desc": "Master the core of web development with modern JS concepts.", "fullstack": "Full-Stack Web Dev", "fullstack_desc": "From frontend to backend, build a complete web app." },
+  "instructors": { "title": "Instructors" },
+  "pricing": { "title": "Pricing", "lead": "Simple, transparent plans for individuals and teams.", "starter": "Starter", "pro": "Pro", "team": "Team" },
+  "contact": { "title": "Contact", "lead": "Have questions? Reach out and we'll respond soon.", "name": "Your name", "email": "Email", "message": "Your message", "send": "Send message" }
+}

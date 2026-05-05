@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Code+ Academy</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    /* Inline fallback font setup in case external fonts fail */
+    :root { --bg: #0b1020; --card: #141a31; --text: #e9e9f2; --muted: #aab4d8; --accent: #6ee7b7; }
+  </style>
+</head>
+<body>
+  <header class="site-header" role="navigation" aria-label="Main navigation">
+    <div class="container header-inner">
+      <div class="logo" aria-label="Code+ Academy logo">Code+ Academy</div>
+      <nav class="main-nav" aria-label="Site">
+        <a href="#home">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#instructors">Instructors</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero container" aria-label="Hero">
+      <div class="hero-content">
+        <h1>Code+ Academy</h1>
+        <p class="subtitle">Practical, project-driven programming courses to help you build real-world software.</p>
+        <div class="cta-row">
+          <a class="btn" href="#courses">Explore Courses</a>
+          <a class="btn outline" href="#pricing">See Pricing</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="Illustration" role="img">
+        <!-- Simple SVG illustration as a placeholder -->
+        <svg width="100%" height="100%" viewBox="0 0 600 400" role="img" aria-label="Code illustration">
+          <defs>
+            <linearGradient id="grad" x1="0" x2="1" y1="0" y2="1">
+              <stop stop-color="#4f46e5" offset="0"/>
+              <stop stop-color="#06b6d4" offset="1"/>
+            </linearGradient>
+          </defs>
+          <rect width="600" height="400" fill="#0b1020" />
+          <rect x="60" y="60" width="480" height="280" rx="16" fill="url(#grad)" opacity="0.25" />
+          <path d="M120 140 L180 140 L240 180 L300 140 L360 180 L420 140" stroke="#93c5fd" stroke-width="6" fill="none" />
+          <rect x="110" y="260" width="380" height="20" fill="#93c5fd" opacity="0.6" />
+        </svg>
+      </div>
+    </section>
+
+    <section id="courses" class="container" aria-label="Courses">
+      <h2>Courses</h2>
+      <p class="lead">Build in-demand skills with project-based curricula.</p>
+      <div class="grid three">
+        <article class="card">
+          <div class="card-icon">🐍</div>
+          <h3>Intro to Python</h3>
+          <p>Learn Python fundamentals and build simple data-driven projects.</p>
+          <a class="card-btn" href="#">View details</a>
+        </article>
+        <article class="card">
+          <div class="card-icon">🟨</div>
+          <h3>JavaScript Essentials</h3>
+          <p>Master the core of web development with modern JS concepts.</p>
+          <a class="card-btn" href="#">View details</a>
+        </article>
+        <article class="card">
+          <div class="card-icon">🧭</div>
+          <h3>Full-Stack Web Dev</h3>
+          <p>From frontend to backend, build a complete web app.</p>
+          <a class="card-btn" href="#">View details</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="instructors" class="container" aria-label="Instructors">
+      <h2>Instructors</h2>
+      <div class="grid three">
+        <div class="instructor card small">
+          <div class="avatar" aria-label="Instructor avatar">A</div>
+          <div class="instructor-info">
+            <strong>Alex Carter</strong>
+            <span>Senior Software Engineer</span>
+          </div>
+        </div>
+        <div class="instructor card small">
+          <div class="avatar" aria-label="Instructor avatar">M</div>
+          <div class="instructor-info">
+            <strong>Maria Lopez</strong>
+            <span>Lead Frontend Developer</span>
+          </div>
+        </div>
+        <div class="instructor card small">
+          <div class="avatar" aria-label="Instructor avatar">R</div>
+          <div class="instructor-info">
+            <strong>Ravi Singh</strong>
+            <span>Data & Algorithms Expert</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="container" aria-label="Pricing">
+      <h2>Pricing</h2>
+      <p class="lead">Simple, transparent plans for individuals and teams.</p>
+      <div class="grid three">
+        <div class="price-card card">
+          <h3>Starter</h3>
+          <div class="price">Free</div>
+          <ul>
+            <li> access to sample courses</li>
+            <li> community support</li>
+          </ul>
+          <button class="btn" disabled>Choose</button>
+        </div>
+        <div class="price-card card highlight">
+          <h3>Pro</h3>
+          <div class="price">$19/mo</div>
+          <ul>
+            <li> full course access</li>
+            <li> certificates</li>
+            <li> project reviews</li>
+          </ul>
+          <a class="btn" href="#contact">Get started</a>
+        </div>
+        <div class="price-card card">
+          <h3>Team</h3>
+          <div class="price">From $99/mo</div>
+          <ul>
+            <li> multi-user licenses</li>
+            <li> admin controls</li>
+          </ul>
+          <a class="btn" href="#contact">Contact sales</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="container" aria-label="Contact">
+      <h2>Contact</h2>
+      <p class="lead">Have questions? Reach out and we'll respond soon.</p>
+      <form class="contact-form" onsubmit="return false;">
+        <input type="text" name="name" placeholder="Your name" required />
+        <input type="email" name="email" placeholder="Email" required />
+        <textarea name="message" placeholder="Your message" rows="4" required></textarea>
+        <button class="btn" type="submit">Send message</button>
+        <p id="form-status" class="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer container" aria-label="Footer">
+    <p>&copy; 2026 Code+ Academy. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
